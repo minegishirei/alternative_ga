@@ -19,6 +19,20 @@
 <script data-goatcounter="http://localhost:8081/count"
         async src="http://localhost:8081//count.js"></script>
 
+          <script src="http://localhost:8083/sdk/web/countly.min.js"></script>
+  <script>
+    Countly.init({
+      app_key: "8cf48d3674ad9a4828e2340bfff6a9ee91d2dc8a",
+      url: "http://localhost:8083"
+    });
+    Countly.track_sessions();
+    Countly.track_pageview();
+
+    function sendSampleEvent() {
+      Countly.add_event({ key: "sample-button", count: 1 });
+    }
+  </script>
+
         <!-- Matomo -->
 <script>
   var _paq = window._paq = window._paq || [];
@@ -29,6 +43,7 @@
     var u="//localhost:8080/";
     _paq.push(['setTrackerUrl', u+'matomo.php']);
     _paq.push(['setSiteId', '1']);
+    _paq.push(['enableSessionReplay']);
     var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
     g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
   })();

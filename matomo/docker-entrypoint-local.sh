@@ -1,6 +1,9 @@
 #!/bin/sh
 set -eu
 
+install -d /var/www/html/plugins/SessionReplay
+cp -R /opt/matomo-session-replay/. /var/www/html/plugins/SessionReplay/
+
 if [ ! -d /var/lib/mysql/mysql ]; then
     mariadb-install-db --user=mysql --datadir=/var/lib/mysql
 fi

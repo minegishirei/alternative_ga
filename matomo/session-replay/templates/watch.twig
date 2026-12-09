@@ -1,0 +1,13 @@
+<div class="page">
+    <h1>Session Replay</h1>
+    <p><a href="index.php?module=SessionReplay&amp;action=index&amp;idSite={{ idSite }}">Back to recordings</a></p>
+    <div id="session-replay-player"
+         data-site-id="{{ idSite }}"
+         data-session-id="{{ sessionId }}"
+         style="min-height: 480px"></div>
+    <p id="session-replay-error" role="status"></p>
+</div>
+
+<link rel="stylesheet" href="plugins/SessionReplay/assets/player.css">
+<script src="plugins/SessionReplay/assets/player.js"></script>
+<script src="plugins/SessionReplay/assets/watch.js"></script>

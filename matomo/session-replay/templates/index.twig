@@ -1,0 +1,31 @@
+<div class="page">
+    <h1>Session Replay</h1>
+    <p>Recent recordings for site {{ idSite }}. Recordings are retained for 7 days.</p>
+
+    {% if sessions is empty %}
+        <p>No recordings yet. Enable recording on a test page and browse it for at least 5 seconds.</p>
+    {% else %}
+        <table class="dataTable">
+            <thead>
+            <tr>
+                <th>Started (UTC)</th>
+                <th>Last activity (UTC)</th>
+                <th>Page path</th>
+                <th>Replay</th>
+            </tr>
+            </thead>
+            <tbody>
+            {% for session in sessions %}
+                <tr>
+                    <td>{{ session.started_at }}</td>
+                    <td>{{ session.updated_at }}</td>
+                    <td>{{ session.page_path }}</td>
+                    <td>
+                        <a href="index.php?module=SessionReplay&amp;action=watch&amp;idSite={{ idSite }}&amp;sessionId={{ session.session_id }}">Watch</a>
+                    </td>
+                </tr>
+            {% endfor %}
+            </tbody>
+        </table>
+    {% endif %}
+</div>

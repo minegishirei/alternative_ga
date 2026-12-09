@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/recorder.js --bundle --format=iife --outfile=dist/recorder.js && esbuild src/player.js --bundle --format=iife --outfile=dist/player.js && cp node_modules/rrweb-player/dist/style.css dist/player.css"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "rrweb": "2.4.0",
+    "rrweb-player": "2.4.0"
+  }
+}

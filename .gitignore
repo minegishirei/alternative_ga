@@ -2,3 +2,5 @@
 **/matomo-db/**
 **/matomo-html/**
 **/umami-trial-db/**
+**/openpanel/.env
+**/countly-data/**
