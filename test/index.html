@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="アクセス解析を試せる3つのサンプルサービス。">
+  <title>サンプルサービス | GAテスト</title>
+  <style>
+    :root { font-family: system-ui, sans-serif; color: #263238; background: #f4f6f7; }
+    body { max-width: 860px; margin: auto; padding: 2rem; }
+    h1 { margin-bottom: .5rem; }
+    .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; margin-top: 2rem; }
+    article { padding: 1.25rem; background: white; border-radius: 1rem; box-shadow: 0 2px 12px #20304012; }
+    a { color: #245c68; }
+  </style>
+
+    <script defer src="http://localhost:3000/script.js" data-website-id="2fa5890c-0c78-4e25-ac76-43c73917c7c3"></script>
+
+<script data-goatcounter="http://localhost:8081/count"
+        async src="http://localhost:8081//count.js"></script>
+
+        <!-- Matomo -->
+<script>
+  var _paq = window._paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="//localhost:8080/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '1']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Code -->
+
+</head>
+<body>
+  <header>
+    <p>GA analytics demo</p>
+    <h1>サンプルサービス</h1>
+    <p>ページを移動して、アクセス解析のページビューや導線を試せます。</p>
+  </header>
+  <main class="services">
+    <article><h2>波音珈琲</h2><p>海辺のカフェとメニュー。</p><a href="coffee.html">サイトを見る →</a></article>
+    <article><h2>オンラインストア</h2><p>コーヒー豆の商品ページ。</p><a href="shop.html">ストアを見る →</a></article>
+    <article><h2>ワークショップ</h2><p>イベントの案内ページ。</p><a href="booking.html">開催情報を見る →</a></article>
+  </main>
+  <script defer src="http://localhost:3000/script.js" data-website-id="2fa5890c-0c78-4e25-ac76-43c73917c7c3"></script>
+  <script data-goatcounter="http://localhost:8081/count" data-goatcounter-settings='{"allow_local":true}' async src="http://localhost:8081/count.js"></script>
+  <script>
+    window._paq = window._paq || [];
+    _paq.push(['trackPageView'], ['enableLinkTracking']);
+    (function () {
+      var u = 'http://localhost:8080/';
+      _paq.push(['setTrackerUrl', u + 'matomo.php'], ['setSiteId', '1']);
+      var s = document.createElement('script');
+      s.async = true; s.src = u + 'matomo.js';
+      document.head.appendChild(s);
+    })();
+  </script>
+</body>
+</html>

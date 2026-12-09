@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="波音珈琲のコーヒーワークショップ。">
+  <title>ワークショップ | 波音珈琲</title>
+  <style>
+    :root { font-family: system-ui, sans-serif; color: #273346; background: #f1f4f8; }
+    body { margin: 0; }
+    header, main, footer { max-width: 800px; margin: auto; padding: 1.5rem; }
+    header { display: flex; justify-content: space-between; }
+    a { color: #345b8c; }
+    .hero { padding: clamp(2rem, 8vw, 5rem); border-radius: 1.5rem; color: white; background: #345b8c; }
+    .details { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; }
+    .details div { padding: 1rem; background: white; border-radius: .75rem; }
+    .button { display: inline-block; padding: .8rem 1.1rem; background: #fff; color: #345b8c; border-radius: 99px; font-weight: 700; text-decoration: none; }
+  </style>
+
+  <script defer src="http://localhost:3000/script.js" data-website-id="2fa5890c-0c78-4e25-ac76-43c73917c7c3"></script>
+
+<script data-goatcounter="http://localhost:8081/count"
+        async src="http://localhost:8081//count.js"></script>
+
+        <!-- Matomo -->
+<script>
+  var _paq = window._paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="//localhost:8080/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '1']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Code -->
+
+</head>
+<body>
+  <header><strong>波音珈琲 WORKSHOP</strong><a href="index.html">サービス一覧</a></header>
+  <main>
+    <section class="hero">
+      <p>初心者歓迎 · 少人数制</p>
+      <h1>自分好みの一杯を、淹れてみよう。</h1>
+      <p>豆の選び方からハンドドリップまで、バリスタと一緒に体験できます。</p>
+      <a class="button" href="#schedule">開催日を見る</a>
+    </section>
+    <section id="schedule">
+      <h2>ワークショップのご案内</h2>
+      <div class="details">
+        <div><h3>日時</h3><p>土曜日 10:00–11:30</p></div>
+        <div><h3>場所</h3><p>波音珈琲 ロースタリー</p></div>
+        <div><h3>参加費</h3><p>¥2,000（豆のお土産付き）</p></div>
+      </div>
+      <p><a href="coffee.html">店舗のメニューを見る →</a></p>
+      <p><a href="shop.html">使用する豆を購入する →</a></p>
+    </section>
+  </main>
+  <footer><small>予約フォームのサンプルです。実際の予約は送信されません。</small></footer>
+  <script defer src="http://localhost:3000/script.js" data-website-id="2fa5890c-0c78-4e25-ac76-43c73917c7c3"></script>
+  <script data-goatcounter="http://localhost:8081/count" data-goatcounter-settings='{"allow_local":true}' async src="http://localhost:8081/count.js"></script>
+  <script>
+    window._paq = window._paq || [];
+    _paq.push(['trackPageView'], ['enableLinkTracking']);
+    (function () {
+      var u = 'http://localhost:8080/';
+      _paq.push(['setTrackerUrl', u + 'matomo.php'], ['setSiteId', '1']);
+      var s = document.createElement('script');
+      s.async = true; s.src = u + 'matomo.js';
+      document.head.appendChild(s);
+    })();
+  </script>
+</body>
+</html>

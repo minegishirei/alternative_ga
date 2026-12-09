@@ -8,9 +8,9 @@
 
 ```sh
 docker build -t umami-local .
-docker run --name umami-local \
+docker run \
   -p 127.0.0.1:3000:3000 \
-  -v umami-trial-db:/var/lib/postgresql/data \
+  -v ./umami-trial-db:/var/lib/postgresql/data \
   -e APP_SECRET="$(openssl rand -hex 32)" \
   umami-local
 ```

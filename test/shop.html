@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="波音珈琲のオンラインストア。焙煎したての豆をご自宅へ。">
+  <title>オンラインストア | 波音珈琲</title>
+  <style>
+    :root { font-family: system-ui, sans-serif; color: #292b28; background: #f8f6f1; }
+    body { margin: 0; }
+    header, main, footer { max-width: 880px; margin: auto; padding: 1.5rem; }
+    header { display: flex; justify-content: space-between; }
+    a { color: #76552d; }
+    .hero { padding: clamp(2rem, 8vw, 5rem); background: #eee2ce; border-radius: 1.5rem; }
+    .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; }
+    article { padding: 1.25rem; background: white; border: 1px solid #e8e1d6; border-radius: 1rem; }
+    .price { font-weight: 700; }
+    .button { display: inline-block; padding: .75rem 1rem; background: #76552d; color: white; border-radius: .5rem; text-decoration: none; }
+  </style>
+
+    <script defer src="http://localhost:3000/script.js" data-website-id="2fa5890c-0c78-4e25-ac76-43c73917c7c3"></script>
+
+<script data-goatcounter="http://localhost:8081/count"
+        async src="http://localhost:8081//count.js"></script>
+
+        <!-- Matomo -->
+<script>
+  var _paq = window._paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="//localhost:8080/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '1']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Code -->
+
+</head>
+<body>
+  <header><strong>波音珈琲 STORE</strong><a href="index.html">サービス一覧</a></header>
+  <main>
+    <section class="hero">
+      <p>焙煎したてを、あなたのもとへ。</p>
+      <h1>毎日のコーヒーを、少し特別に。</h1>
+      <p>海辺のロースタリーから、少量ずつ丁寧にお送りします。</p>
+      <a class="button" href="#products">商品を選ぶ</a>
+    </section>
+    <section id="products">
+      <h2>コーヒー豆</h2>
+      <div class="products">
+        <article><h3>シーサイドブレンド 200g</h3><p>毎日飲みたい、バランスのよい中煎り。</p><p class="price">¥1,400</p><a href="booking.html">定期便について →</a></article>
+        <article><h3>サンライズデカフェ 200g</h3><p>夜にも楽しめる、やさしいデカフェ。</p><p class="price">¥1,600</p><a href="coffee.html">店舗で味を試す →</a></article>
+      </div>
+    </section>
+  </main>
+  <footer><small>お買い物体験のサンプルページです。決済は行われません。</small></footer>
+  <script defer src="http://localhost:3000/script.js" data-website-id="2fa5890c-0c78-4e25-ac76-43c73917c7c3"></script>
+  <script data-goatcounter="http://localhost:8081/count" data-goatcounter-settings='{"allow_local":true}' async src="http://localhost:8081/count.js"></script>
+  <script>
+    window._paq = window._paq || [];
+    _paq.push(['trackPageView'], ['enableLinkTracking']);
+    (function () {
+      var u = 'http://localhost:8080/';
+      _paq.push(['setTrackerUrl', u + 'matomo.php'], ['setSiteId', '1']);
+      var s = document.createElement('script');
+      s.async = true; s.src = u + 'matomo.js';
+      document.head.appendChild(s);
+    })();
+  </script>
+</body>
+</html>

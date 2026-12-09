@@ -6,9 +6,9 @@
 
 ```sh
 docker build -t goatcounter-local .
-docker run --name goatcounter-local \
+docker run \
   -p 127.0.0.1:8081:8080 \
-  -v goatcounter-data:/home/goatcounter/goatcounter-data \
+  -v ./goatcounter-data:/home/goatcounter/goatcounter-data \
   goatcounter-local
 ```
 
